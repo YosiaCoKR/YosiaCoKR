@@ -5,7 +5,7 @@
   {
    "name": "Jupyter Notebook",
    "bytes": 12866672,
-   "pct": 74.0
+   "pct": 73.8
   },
   {
    "name": "PowerShell",
@@ -13,14 +13,14 @@
    "pct": 7.6
   },
   {
+   "name": "TypeScript",
+   "bytes": 918571,
+   "pct": 5.3
+  },
+  {
    "name": "HTML",
    "bytes": 906687,
    "pct": 5.2
-  },
-  {
-   "name": "TypeScript",
-   "bytes": 872162,
-   "pct": 5.0
   },
   {
    "name": "JavaScript",
@@ -29,7 +29,7 @@
   },
   {
    "name": "CSS",
-   "bytes": 284341,
+   "bytes": 284906,
    "pct": 1.6
   }
  ]

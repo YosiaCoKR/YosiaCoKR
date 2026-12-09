@@ -1,7 +1,7 @@
 {
  "user": "YosiaCoKR",
- "total": 312,
- "current_streak": 1,
+ "total": 314,
+ "current_streak": 2,
  "longest_streak": 6,
  "best_day": {
   "date": "2026-11-23",
@@ -20,7 +20,7 @@
   "2026-09": 26,
   "2026-10": 26,
   "2026-11": 179,
-  "2026-12": 18
+  "2026-12": 20
  },
  "days": [
   {
@@ -2591,6 +2591,13 @@
    "level": 2,
    "week": 52,
    "dow": 2
+  },
+  {
+   "date": "2026-12-09",
+   "count": 2,
+   "level": 1,
+   "week": 52,
+   "dow": 3
   }
  ]
 }

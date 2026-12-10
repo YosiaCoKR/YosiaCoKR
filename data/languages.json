@@ -4,23 +4,23 @@
  "languages": [
   {
    "name": "Jupyter Notebook",
-   "bytes": 12866672,
-   "pct": 73.8
+   "bytes": 13132576,
+   "pct": 74.2
   },
   {
    "name": "PowerShell",
    "bytes": 1322682,
-   "pct": 7.6
+   "pct": 7.5
   },
   {
    "name": "TypeScript",
    "bytes": 919264,
-   "pct": 5.3
+   "pct": 5.2
   },
   {
    "name": "HTML",
    "bytes": 906687,
-   "pct": 5.2
+   "pct": 5.1
   },
   {
    "name": "JavaScript",
